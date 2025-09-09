@@ -5,7 +5,7 @@
 > One **Flask API** serves both **Streamlit** (web) and **Flutter** (mobile), ensuring identical outputs.
 
 **Live demo:** https://pneumoscan-thelungdiseasedetectionapp.streamlit.app/  
-**Repo:** https://github.com/MTalhaSaleem22/pneumoscan  
+  
 **Model artifact (.keras):** <Add GitHub Release URL here>
 
 ---
@@ -20,4 +20,5 @@ The model runs on a 224×224 RGB tensor (DenseNet-121), while visualization keep
 - 🔌 **Single API**: Flask `/predict` + `/health` → Streamlit & Flutter get **identical** films  
 - 🔒 **Privacy**: In-memory only; **no image storage**; sanity checks for non-CXRs  
 - 📈 **Test metrics**: Accuracy **0.802**; F1 — **LC 0.917**, **Normal 0.648**, **Pneumonia 0.867**, **TB 0.740**
+
 
